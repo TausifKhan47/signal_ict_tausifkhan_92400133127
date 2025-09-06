@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: signal_ict_tausifkhan_92400133127
+Version: 0.1.1
+Summary: Custom Python package for signal generation
+Home-page: https://github.com/TausifKhan47/signal_ict_tausifkhan_92400133127
+Author: Tausif Khan
+Author-email: tausif.n.n.73n@gmail.com
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: requires-dist
+Dynamic: summary
+
+# signal_ICT_TausifKhan_92400133127
+
+This package demonstrates basic **Signals and Systems** concepts using Python.
+
+##  Modules
+- **unitary_signals.py** → unit step, unit impulse, ramp signal  
+- **trigonometric_signals.py** → sine, cosine, exponential signals  
+- **operations.py** → time shift, scaling, addition, multiplication  
+
+##  Installation
+To install from source:
+```bash
+pip install .
